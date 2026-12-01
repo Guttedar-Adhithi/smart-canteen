@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Canteen | Food Waste Management</title>
+
+    <!-- Linking CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 Smart Canteen</h1>
+    <p>Food Waste Management System</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Welcome, Admin!</h2>
+    </section>
+
+    <section class="dashboard">
+        <div class="card">
+            <h3>🍱 Food Prepared</h3>
+            <h2 id="prepared">0 kg</h2>
+        </div>
+
+        <div class="card">
+            <h3>🥗 Food Consumed</h3>
+            <h2 id="consumed">0 kg</h2>
+        </div>
+
+        <div class="card">
+            <h3>🗑️ Food Wasted</h3>
+            <h2 id="wasted">0 kg</h2>
+        </div>
+
+        <div class="card">
+            <h3>📊 Waste Percentage</h3>
+            <h2 id="percentage">0%</h2>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>➕ Add Food Details</h2>
+
+        <form id="foodForm">
+            <label>Food Name</label>
+            <input id="foodName" required placeholder="Rice">
+
+            <label>Number of Students</label>
+            <input id="students" type="number" min="1" required>
+
+            <label>Food Prepared (kg)</label>
+            <input id="foodPrepared" type="number"
+            min="0.01" step="0.01" required>
+
+            <label>Leftover Food (kg)</label>
+            <input id="foodLeftover" type="number"
+            min="0" step="0.01" required>
+
+            <button type="submit">Save Food Details</button>
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>📊 Food Waste Analysis</h2>
+
+        <div class="progress">
+            <div id="wasteBar"></div>
+        </div>
+
+        <p id="wasteMessage">No records yet.</p>
+    </section>
+
+    <section class="panel">
+        <h2>🤖 Food Demand Estimation</h2>
+
+        <p id="prediction">Add food records to begin.</p>
+
+        <button onclick="predictDemand()">
+            Predict Tomorrow's Demand
+        </button>
+    </section>
+
+    <section class="panel">
+        <h2>📋 Food Records</h2>
+        <div id="records">No records available.</div>
+    </section>
+</main>
+
+<footer>
+    Smart Canteen © 2026 | Sustainable Campus 🌍
+</footer>
+
+<!-- Linking JavaScript file -->
+<script src="script.js"></script>
+
+</body>
+</html>
